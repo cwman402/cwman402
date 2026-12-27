@@ -1,6 +1,6 @@
-# Hi, I'm Wing Man 👋
+# Hi , Im WingMan👋, fun projects and specialized in systematic trading
 
-**Self-hosted DevOps, quant backtesting, and language experiments — practical tools built end to end.**
+** Self-hosted DevOps, quant backtesting, and language experiments — practical tools built end to end.**
 
 ## What I'm building
 
