@@ -19,6 +19,7 @@
 
 - 📺 **Easy English** — [The 500-Word English With No Tenses](https://youtu.be/3WNQaJJxPOM) · [full playlist](https://www.youtube.com/playlist?list=PLQ9eJhEkhfEY)
 
+📺 **Future Human** - https://youtu.be/m3cKgrNl4Mo
 ---
 
 *Every project above is open source — issues and PRs are welcome.*
