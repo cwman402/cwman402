@@ -17,7 +17,9 @@
 
 ## Watch
 
-- 📺 **Easy English** — [The 500-Word English With No Tenses](https://youtu.be/3WNQaJJxPOM) · [full playlist](https://www.youtube.com/playlist?list=PLQ9eJhEkhfEY)
+Backtests, walk-forward, Monte Carlo, parameter optimization, browser debugging, research notebooks and free/licensed data in one account-isolated workspace.  https://cman-r9-1.tail0f12ba.ts.net:8443
+
+📺 **Easy English** — [The 500-Word English With No Tenses](https://youtu.be/3WNQaJJxPOM) · [full playlist](https://www.youtube.com/playlist?list=PLQ9eJhEkhfEY)
 
 📺 **Future Human** - https://youtu.be/m3cKgrNl4Mo
 ---
